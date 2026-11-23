@@ -7,7 +7,7 @@ Chaque `git push` sur `main` met le site en ligne automatiquement :
 
 ## Sources des produits
 - Boutique Etsy : https://www.etsy.com/fr/shop/BonToutouEditions (PDF à imprimer)
-- Page auteur Amazon : https://www.amazon.fr/e/B0HR225QPC (auteur « Mathieu A » ; livres brochés et ebooks Kindle)
+- Page auteur Amazon : https://www.amazon.fr/stores/author/B0HR225QPC (auteur « Mathieu A » ; livres brochés et ebooks Kindle)
 - Amazon et Etsy bloquent les requêtes directes : les lire avec Firecrawl (`firecrawl_scrape`, format `json`, `maxAge: 0`).
 - Un produit est identifié par son numéro d'annonce Etsy (`etsy.com/fr/listing/<numéro>`) ou son ASIN Amazon (`amazon.fr/dp/<ASIN>`). Un produit est « nouveau » si ce numéro ou cet ASIN n'apparaît nulle part dans `index.html`.
 
